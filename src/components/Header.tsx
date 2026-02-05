@@ -61,7 +61,7 @@ export default function Header() {
 
   return (
     <CardNav
-      logo="/logo.svg"
+      logo="/next.svg"
       logoAlt="Fajar Geran Arifin Logo"
       items={items}
       baseColor="#fff"
